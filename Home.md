@@ -12,6 +12,8 @@ Welcome to the INET-Monday-Fall2023-Team-3 wiki!
 
 In our application, students are the main users who create graphs to organize their projects, curriculum paths, etc. Students can register on our application, edit, and manage their information. In addition to this, students can share their graphs with others, view graphs shared with them, and comment on the graphs of other students. The students can get suggestions or tips from the advisor and administrators on how to modify their respective graphs if needed.
 
+Our app provides predeifned courses node craeted from NYU syllabuses for students to choose from and create nodes. The dependency of courses will also be provided and displayed on the graph if them are in our database. Students can also create dependency themselves, as the requirements of courses may change. Meanwhile, for all the predefined courses in our database, our app provides forum for each individual course for student and faculties to discuss. This will help students with course selection.
+
 ## Advisor
 
 Advisors could see the course arrangement graphs shared by students, and then review those graphs. They can leave comments(like suggestion and reminders) on the graph, and discuss with students. Besides, advisors can leave suggestions on the forum for individual courses to help students with course selection. More importantly, just like normal users,  advisors can also use our app the manage their daily tasks.

@@ -26,7 +26,7 @@ Our program is open to general users beyond the scope of college students - anyo
 ## Account Registration & Management - User 
 
 Users(including students and faculties) can register on our website by providing a username and password(or through NYU ID Authentication). They can log in to our website with the account they created, and edit their profile, identities, and preferences.
-As a User, I would like to be able to register an account with my personal information, so that everything I made on this website will be saved for later use.
+- As a User, I would like to be able to register an account with my personal information, so that everything I made on this website will be saved for later use.
 - As a Registered User, I would like to be able to log into the website using my login credentials, so that I can see all the saved contents.
 - As a Registered User, I would like to be able to modify my account information, so that I can keep them accurate.
 

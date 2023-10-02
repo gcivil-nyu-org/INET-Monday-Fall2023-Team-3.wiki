@@ -18,7 +18,7 @@ Our app provides predeifned courses node craeted from NYU syllabuses for student
 
 Advisors could see the course arrangement graphs shared by students, and then review those graphs. They can leave comments(like suggestion and reminders) on the graph, and discuss with students. Besides, advisors can leave suggestions on the forum for individual courses to help students with course selection. More importantly, just like normal users,  advisors can also use our app the manage their daily tasks.
 
-## general users
+## General Users
 
 Our program is open to general users beyond the scope of college students - anyone who wants to use the program to organize their projects or tasks. Like students, general users can create tasks and dependencies and share their graphs with others. The only thing they do not have access to, compared to the students and advisors, is the the course database. General users will not see the pre-defined classes. Instead, they will create their custom tasks (nodes) and add dependency edges between the nodes.
 

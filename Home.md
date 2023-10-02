@@ -2,7 +2,7 @@ Welcome to the INET-Monday-Fall2023-Team-3 wiki!
 
 # High Level Context Analysis Diagram
 
-<img width="1227" alt="image" src="https://github.com/gcivil-nyu-org/INET-Monday-Fall2023-Team-3/assets/56063116/29618681-c0b9-45a3-ac5c-10ba809ddc1b">
+<img width="1066" alt="image" src="https://github.com/gcivil-nyu-org/INET-Monday-Fall2023-Team-3/assets/46698580/d0b4e866-297e-4d2b-8916-a78cc00a2c2f">
 
 # Epics
 

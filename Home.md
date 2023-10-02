@@ -53,7 +53,7 @@ Users can share their graph with others either by link or by clicking the share 
 # Graph Commenting
 Users can leave comments on their own graphs and the graphs they have access to. In this way, they will benefit from communicating with others. 
 - As a Registered User (Student), I would like to be able to see all the comments on my graph, so that I can see others’ recommendations and ideas about my graph.
-- As a Registered User (Administrator or anyone), I would like to be able to leave comments on others’ graphs shared with me, so that I can communicate my thoughts with others.
+- As a Registered User (Student and Advisor), I would like to be able to leave comments on others’ graphs shared with me, so that I can communicate my thoughts with others.
 # Node Commenting
 Users can view course evaluations so that they can decide on whether to take those courses.
 - As a Registered User (Student), I would like to be able to click on a course node and see all the comments about that course.

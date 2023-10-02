@@ -4,6 +4,22 @@ Welcome to the INET-Monday-Fall2023-Team-3 wiki!
 
 <img width="1066" alt="image" src="https://github.com/gcivil-nyu-org/INET-Monday-Fall2023-Team-3/assets/46698580/d0b4e866-297e-4d2b-8916-a78cc00a2c2f">
 
+
+# User Persona
+
+# Student
+
+In our application, students are the main users who create graphs to organize their projects, curriculum paths, etc. Students can register on our application, edit, and manage their information. In addition to this, students can share their graphs with others, view graphs shared with them, and comment on the graphs of other students. The students can get suggestions or tips from the advisor and administrators on how to modify their respective graphs if needed.
+
+# Advisor
+
+Advisors could see the course arrangement graphs shared by students, and then review those graphs. They can leave comments(like suggestion and reminders) on the graph, and discuss with students. Besides, advisors can leave suggestions on the forum for individual courses to help students with course selection. More importantly, just like normal users,  advisors can also use our app the manage their daily tasks.
+
+# general users
+
+Our program is open to general users beyond the scope of college students - anyone who wants to use the program to organize their projects or tasks. Like students, general users can create tasks and dependencies and share their graphs with others. The only thing they do not have access to, compared to the students and advisors, is the the course database. General users will not see the pre-defined classes. Instead, they will create their custom tasks (nodes) and add dependency edges between the nodes.
+
+
 # Epics
 
 # Account Registration & Management - User 

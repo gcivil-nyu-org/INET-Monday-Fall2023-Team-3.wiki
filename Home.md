@@ -2,7 +2,8 @@ Welcome to the INET-Monday-Fall2023-Team-3 wiki!
 
 # High Level Context Analysis Diagram
 
-[<img width="1066" alt="image" src="https://github.com/gcivil-nyu-org/INET-Monday-Fall2023-Team-3/assets/46698580/d0b4e866-297e-4d2b-8916-a78cc00a2c2f">](https://www.figma.com/file/mOp0u0CcvXJxdhZOx6c3PP/High-Level-Context-Diagram-SF?type=design&node-id=1%3A2&mode=design&t=zQ5rt4O0zY7nblNd-1)
+
+<img width="1065" alt="image" src="https://github.com/gcivil-nyu-org/INET-Monday-Fall2023-Team-3/assets/46698580/44fce800-4815-4092-807c-90c0a60e3ba7">
 
 
 # User Persona

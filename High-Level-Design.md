@@ -17,4 +17,5 @@
 ![Sequence diagram - Canvas](https://github.com/gcivil-nyu-org/INET-Monday-Fall2023-Team-3/assets/46698580/fe8f09eb-b4e3-4711-af79-b9d5c624999a)
 
 # Graph Management
+![Sequence diagram - graph management](https://github.com/gcivil-nyu-org/INET-Monday-Fall2023-Team-3/assets/46698580/8fe0a7ec-685a-461d-bf58-f2593ac141d5)
 
